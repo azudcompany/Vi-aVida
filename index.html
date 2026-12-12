@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Finca Viñavida · Los Chacayes, Valle de Uco</title>
+<meta name="claude:search" content="Sitio web minimalista para una bodega y finca de montaña en Mendoza. Fondo claro color hueso, tipografía serif fina y mucho aire. En la portada, la palabra Viñavida se parte en dos y en el medio gira una foto aérea del viñedo circular; al bajar, el círculo crece y empuja las palabras. Al bajar, los títulos suben palabra por palabra, los números cuentan, las fotos se abren y un tramo horizontal recorre un año en la finca. La experiencia aparece dentro de un círculo que se agranda. Secciones de la finca, vinos, terroir, experiencia y contacto.">
+<meta name="description" content="Finca Viñavida. Bodega y finca en Los Chacayes, Valle de Uco, Mendoza. Cien hectáreas al pie de los Andes, plantadas en círculo desde 2004.">
+<meta property="og:title" content="Finca Viñavida">
+<meta property="og:description" content="Bodega y finca en Los Chacayes, Valle de Uco, Mendoza.">
+<meta name="theme-color" content="#f2eee7">
+<link rel="preload" as="font" type="font/woff2" href="fonts/cormorant-garamond-latin-300-normal.woff2" crossorigin>
+<link rel="preload" as="image" href="img/circulo.webp">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js');</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Winery","name":"Finca Viñavida","address":{"@type":"PostalAddress","streetAddress":"Ruta Nacional 94","addressLocality":"Los Chacayes","addressRegion":"Mendoza","addressCountry":"AR"},"email":"experiencia@vinavida.com.ar","telephone":"+54 9 2616 56-6666","sameAs":["https://www.instagram.com/fincavinavida/"]}
+</script>
+</head>
+<body>
+
+<!-- Edad -->
+<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-q">
+  <div class="gate__box">
+    <svg class="mark gate__mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18.5"/><circle cx="20" cy="20" r="12.5"/><circle cx="20" cy="20" r="6.5"/><circle class="dot" cx="20" cy="20" r="1.6"/></svg>
+    <p class="eyebrow">Finca Viñavida</p>
+    <h2 class="gate__q" id="gate-q">¿Sos mayor de 18 años?</h2>
+    <div class="gate__actions">
+      <button class="btn btn--ink" type="button" data-gate="si">Sí, entrar</button>
+      <button class="btn btn--line" type="button" data-gate="no">No</button>
+    </div>
+    <p class="gate__no" hidden>Te esperamos cuando cumplas 18.</p>
+  </div>
+  <p class="gate__legal">Beber con moderación. Prohibida su venta a menores de 18 años.</p>
+</div>
+
+<!-- Header -->
+<header class="hd" id="hd">
+  <a class="hd__logo" href="#inicio" aria-label="Finca Viñavida, inicio">
+    <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle class="base" cx="20" cy="20" r="18.5"/><circle class="prog" cx="20" cy="20" r="18.5" pathLength="1"/><circle cx="20" cy="20" r="12.5"/><circle cx="20" cy="20" r="6.5"/><circle class="dot" cx="20" cy="20" r="1.6"/></svg>
+    <span>Viñavida</span>
+  </a>
+  <nav class="hd__nav" aria-label="Principal">
+    <a href="#finca">La finca</a>
+    <a href="#vinos">Vinos</a>
+    <a href="#chacayes">Los Chacayes</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#visitanos">Visitanos</a>
+  </nav>
+  <div class="hd__end">
+    <a class="hd__shop" href="https://tiendavinavida.mitiendanube.com/" target="_blank" rel="noopener">Tienda <span aria-hidden="true">↗</span></a>
+    <a class="btn btn--line btn--sm hd__cta" href="#experiencia">Reservar</a>
+    <button class="hd__menu" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+  </div>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Menú">
+    <a href="#finca">La finca</a>
+    <a href="#vinos">Vinos</a>
+    <a href="#chacayes">Los Chacayes</a>
+    <a href="#experiencia">Experiencia</a>
+    <a href="#visitanos">Visitanos</a>
+  </nav>
+  <a class="menu__shop" href="https://tiendavinavida.mitiendanube.com/" target="_blank" rel="noopener">Tienda online ↗</a>
+</div>
+
+<main>
+
+<!-- Portada -->
+<section class="hero" id="inicio" aria-label="Portada">
+  <div class="hero__stage">
+    <h1 class="hero__title" aria-label="Viñavida">
+      <span class="hero__word hero__word--l" aria-hidden="true"><span class="hero__in">Viña</span></span>
+      <span class="hero__disc">
+        <span class="hero__img"><img src="img/circulo.webp" width="988" height="988" alt="El viñedo circular de la finca, visto desde arriba"></span>
+        <svg class="hero__ring" viewBox="0 0 200 200" aria-hidden="true">
+          <defs><path id="ring-path" d="M100,100 m-92,0 a92,92 0 1,1 184,0 a92,92 0 1,1 -184,0"/></defs>
+          <text><textPath href="#ring-path" textLength="578">Finca Viñavida · Los Chacayes · Valle de Uco · Mendoza · Desde 2004 ·&#160;</textPath></text>
+        </svg>
+      </span>
+      <span class="hero__word hero__word--r" aria-hidden="true"><span class="hero__in">vida</span></span>
+    </h1>
+    <div class="hero__meta">
+    <p class="hero__sub">Finca y bodega en Los Chacayes, Valle de Uco, Mendoza</p>
+    <div class="hero__foot">
+      <span>Desde 2004</span>
+      <span class="hero__scroll">Bajá para recorrer la finca</span>
+      <span>1.100 m s. n. m.</span>
+    </div>
+    </div>
+  </div>
+</section>
+
+<!-- La finca -->
+<section class="intro" id="finca">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>La finca</p>
+    <p class="lead" data-words>Cien hectáreas al pie de los Andes, plantadas en círculo en 2004 para que cada planta madure igual. Una finca familiar, hoy en manos de la segunda generación.</p>
+    <dl class="stats">
+      <div data-reveal><dt>Hectáreas</dt><dd data-count="100">100</dd></div>
+      <div data-reveal><dt>Parcelas</dt><dd data-count="34">34</dd></div>
+      <div data-reveal><dt>Variedades</dt><dd data-count="10">10</dd></div>
+      <div data-reveal><dt>Medallas de oro</dt><dd data-count="13">13</dd></div>
+    </dl>
+  </div>
+</section>
+
+<figure class="wide">
+  <div class="wide__frame"><img src="img/hero-poster.webp" width="1344" height="752" alt="El viñedo y el bosque circular de álamos al atardecer, con la cordillera de fondo" loading="lazy"></div>
+  <figcaption class="wrap">Los álamos rodean la bodega y crean su propio microclima.</figcaption>
+</figure>
+
+<!-- Vinos -->
+<section class="wines" id="vinos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <p class="eyebrow" data-reveal>Vinos</p>
+        <h2 class="h2" data-split>Tres vinos, un mismo círculo.</h2>
+      </div>
+      <p class="sec-head__aside" data-reveal>Trece medallas de oro y doble oro entre 2011 y 2015, con vinos nacidos en Los Chacayes.</p>
+    </div>
+    <div class="wines__grid">
+      <article class="wine" data-reveal>
+        <a class="wine__panel" href="https://tiendavinavida.mitiendanube.com/" target="_blank" rel="noopener" aria-label="Comprar Bien Nacido en la tienda">
+          <span class="wine__tag">Insignia</span>
+          <img src="img/bien-nacido.webp" width="420" height="1220" alt="Botella de Bien Nacido" loading="lazy">
+        </a>
+        <h3 class="wine__name">Bien Nacido <span>2022</span></h3>
+        <p class="wine__kind">Blend de seis variedades</p>
+        <p class="wine__note">Cosechado a mano y criado 14 meses, entre acero y barricas francesas. Frutas negras, especias y un final largo.</p>
+      </article>
+      <article class="wine" data-reveal>
+        <a class="wine__panel" href="https://tiendavinavida.mitiendanube.com/" target="_blank" rel="noopener" aria-label="Comprar Business Class en la tienda">
+          <img src="img/business-class.webp" width="420" height="1220" alt="Botella de Business Class" loading="lazy">
+        </a>
+        <h3 class="wine__name">Business Class</h3>
+        <p class="wine__kind">Malbec</p>
+        <p class="wine__note">Doble medalla de oro con su cosecha 2011. El Malbec de las parcelas circulares.</p>
+      </article>
+      <article class="wine" data-reveal>
+        <a class="wine__panel" href="https://tiendavinavida.mitiendanube.com/" target="_blank" rel="noopener" aria-label="Comprar Seda en la tienda">
+          <img src="img/seda.webp" width="420" height="1220" alt="Botella de Seda" loading="lazy">
+        </a>
+        <h3 class="wine__name">Seda</h3>
+        <p class="wine__kind">Petit Verdot</p>
+        <p class="wine__note">Medalla de oro con su cosecha 2014. Una variedad poco común, hecha con paciencia.</p>
+      </article>
+    </div>
+    <div class="wines__cta" data-reveal>
+      <a class="btn btn--ink" href="https://tiendavinavida.mitiendanube.com/" target="_blank" rel="noopener">Comprar en la tienda online</a>
+    </div>
+  </div>
+</section>
+
+<!-- Los Chacayes -->
+<section class="terroir" id="chacayes">
+  <div class="wrap terroir__grid">
+    <figure class="terroir__img">
+      <img src="img/galeria-cordillera.webp" width="880" height="1168" alt="La cordillera de los Andes vista desde el viñedo" loading="lazy">
+    </figure>
+    <div class="terroir__txt">
+      <p class="eyebrow" data-reveal>Los Chacayes · Indicación Geográfica 2017</p>
+      <h2 class="h2" data-split>Piedra, viento<br> y altura.</h2>
+      <p class="body" data-reveal>Un terroir de montaña en el Valle de Uco, atravesado por el Arroyo Grande. Días de sol fuerte, noches frías y suelos de piedra que les dan a los vinos un perfil fresco, especiado y profundo.</p>
+      <dl class="facts">
+        <div><dt>Altura</dt><dd>1.100 a 1.500 m</dd></div>
+        <div><dt>Suelo</dt><dd>Aluvial, canto rodado sobre base calcárea</dd></div>
+        <div><dt>Amplitud térmica</dt><dd>22 a 25 °C entre el día y la noche</dd></div>
+        <div><dt>Lluvia</dt><dd>Cerca de 300 mm al año</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- Un año en la finca: tramo horizontal -->
+<section class="year" id="anio" aria-label="Un año en la finca">
+  <div class="year__pin">
+    <div class="year__head wrap">
+      <p class="eyebrow">Un año en la finca</p>
+      <h2 class="h2" data-split>Del viñedo<br> a la copa.</h2>
+      <p class="body">El trabajo en el viñedo empieza de nuevo en cada temporada. Así es un año en Viñavida.</p>
+      <p class="year__hint">Deslizá <span aria-hidden="true">→</span></p>
+    </div>
+    <div class="year__track">
+      <div class="year__intro">
+        <p class="eyebrow">Un año en la finca</p>
+        <h2 class="h2" data-split>Del viñedo<br> a la copa.</h2>
+        <p class="body">El trabajo en el viñedo empieza de nuevo en cada temporada. Así es un año en Viñavida.</p>
+        <p class="year__hint"><span class="d">Seguí bajando</span><span class="m">Deslizá</span> <span aria-hidden="true">→</span></p>
+      </div>
+      <article class="year__item">
+        <div class="year__img"><img src="img/familia-poda.webp" width="896" height="1120" alt="Guantes y tijera de podar sobre un cajón, en el viñedo" loading="lazy"></div>
+        <p class="year__meta"><span class="year__n">01</span><span>Invierno</span></p>
+        <h3 class="year__title">La poda</h3>
+        <p class="year__txt">El año empieza con la poda, a mano y planta por planta. De ese trabajo depende toda la temporada.</p>
+      </article>
+      <article class="year__item">
+        <div class="year__img"><img src="img/galeria-manos.webp" width="896" height="1120" alt="Manos sosteniendo un racimo de uvas maduras" loading="lazy"></div>
+        <p class="year__meta"><span class="year__n">02</span><span>Verano</span></p>
+        <h3 class="year__title">La maduración</h3>
+        <p class="year__txt">Días de sol fuerte y noches frías. En las parcelas circulares, la uva madura despacio y pareja.</p>
+      </article>
+      <article class="year__item">
+        <div class="year__img"><img src="img/exp-cosecha.webp" width="1168" height="880" alt="Cosecha a mano de racimos en una caja" loading="lazy"></div>
+        <p class="year__meta"><span class="year__n">03</span><span>Otoño</span></p>
+        <h3 class="year__title">La vendimia</h3>
+        <p class="year__txt">Entre marzo y abril cosechamos a mano, mientras los álamos de la finca se vuelven oro.</p>
+      </article>
+      <article class="year__item">
+        <div class="year__img"><img src="img/familia-barrica.webp" width="896" height="1120" alt="Vino servido desde una barrica con una pipeta" loading="lazy"></div>
+        <p class="year__meta"><span class="year__n">04</span><span>Bodega</span></p>
+        <h3 class="year__title">La crianza</h3>
+        <p class="year__txt">Bien Nacido descansa 14 meses entre acero y barricas francesas, y 10 meses más en botella.</p>
+      </article>
+      <article class="year__item">
+        <div class="year__img"><img src="img/galeria-copas.webp" width="1024" height="1024" alt="Dos copas de vino tinto frente a la cordillera" loading="lazy"></div>
+        <p class="year__meta"><span class="year__n">05</span><span>Todo el año</span></p>
+        <h3 class="year__title">La copa</h3>
+        <p class="year__txt">Un vino de montaña, nacido en Los Chacayes. Te esperamos para probarlo donde nace.</p>
+      </article>
+    </div>
+    <div class="year__bar" aria-hidden="true"><span></span></div>
+  </div>
+</section>
+
+<!-- Experiencia -->
+<section class="exp" id="experiencia">
+  <div class="wrap exp__grid">
+    <div class="exp__txt">
+      <p class="eyebrow" data-reveal>Experiencia</p>
+      <h2 class="h2" data-split>Tour circular y picnic en la finca.</h2>
+      <p class="body" data-reveal>Caminá el viñedo circular de Malbec y quedate a comer en un rincón privado del jardín, bajo los álamos, con el vino donde nace.</p>
+      <ul class="exp__list" data-reveal>
+        <li>Quesos artesanales</li>
+        <li>Embutidos mendocinos</li>
+        <li>Aceitunas y pan casero</li>
+        <li>Frutas y algo dulce</li>
+        <li>Una botella de Bien Nacido</li>
+        <li>Agua</li>
+      </ul>
+      <div class="exp__actions" data-reveal>
+        <a class="btn btn--bone" href="https://wa.me/5492616566666?text=Hola%2C%20quiero%20reservar%20el%20tour%20circular%20y%20picnic%20en%20Vi%C3%B1avida" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+        <a class="link" href="mailto:experiencia@vinavida.com.ar">Visitas a medida: escribinos</a>
+      </div>
+    </div>
+    <figure class="exp__img">
+      <img src="img/exp-picnic.webp" width="1168" height="880" alt="Picnic con quesos, embutidos, pan y vino bajo los álamos" loading="lazy">
+    </figure>
+  </div>
+</section>
+
+<!-- Visitanos -->
+<section class="visit" id="visitanos">
+  <div class="wrap">
+    <p class="eyebrow" data-reveal>Visitanos</p>
+    <h2 class="visit__title" data-split>Te esperamos en la finca.</h2>
+    <div class="visit__grid">
+      <div data-reveal>
+        <h3 class="mini">Dónde</h3>
+        <p>Ruta Nacional 94<br>Los Chacayes, Valle de Uco<br>Mendoza, Argentina</p>
+        <a class="link" href="https://www.google.com/maps/search/?api=1&amp;query=Finca+Vi%C3%B1avida+Los+Chacayes+Mendoza" target="_blank" rel="noopener">Cómo llegar ↗</a>
+      </div>
+      <div data-reveal>
+        <h3 class="mini">Contacto</h3>
+        <p>Experiencias<br><a href="mailto:experiencia@vinavida.com.ar">experiencia@vinavida.com.ar</a></p>
+        <p>Venta directa<br><a href="https://wa.me/5492616566666" target="_blank" rel="noopener">+54 9 2616 56-6666</a></p>
+        <p>Vinotecas y restaurantes<br><a href="https://wa.me/5491154728131" target="_blank" rel="noopener">+54 9 11 5472-8131</a></p>
+      </div>
+      <div data-reveal>
+        <h3 class="mini">Novedades</h3>
+        <p>Sé el primero en probar la próxima cosecha.</p>
+        <form class="news" id="news" novalidate>
+          <label class="sr" for="news-email">Email</label>
+          <input id="news-email" type="email" placeholder="Tu email" autocomplete="email" required>
+          <button type="submit" aria-label="Suscribirme">→</button>
+        </form>
+        <p class="news__ok" hidden>Listo. Te escribimos con la próxima cosecha.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <div class="ft__word" aria-hidden="true" data-split>Viña<span class="ft__o"><svg class="mark" viewBox="0 0 40 40"><circle cx="20" cy="20" r="18.5"/><circle cx="20" cy="20" r="12.5"/><circle cx="20" cy="20" r="6.5"/><circle class="dot" cx="20" cy="20" r="1.6"/></svg></span><i>vida</i></div>
+    <div class="ft__row">
+      <nav aria-label="Pie">
+        <a href="#finca">La finca</a>
+        <a href="#vinos">Vinos</a>
+        <a href="#chacayes">Los Chacayes</a>
+        <a href="#experiencia">Experiencia</a>
+        <a href="https://tiendavinavida.mitiendanube.com/" target="_blank" rel="noopener">Tienda</a>
+        <a href="https://www.instagram.com/fincavinavida/" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+      <p>Beber con moderación. Prohibida su venta a menores de 18 años.</p>
+      <p>© 2026 Finca Viñavida</p>
+    </div>
+  </div>
+</footer>
+
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/lenis.min.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
