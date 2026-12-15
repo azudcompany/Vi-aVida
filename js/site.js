@@ -35,7 +35,7 @@
   function setMenu(open) {
     menu.hidden = !open;
     menuBtn.setAttribute('aria-expanded', String(open));
-    menuBtn.textContent = open ? 'Cerrar' : 'Menú';
+    menuBtn.textContent = window.VV ? VV.t(open ? 'Cerrar' : 'Menú') : (open ? 'Cerrar' : 'Menú');
     if (lenis) { open ? lenis.stop() : lenis.start(); }
     document.body.style.overflow = open ? 'hidden' : '';
   }
