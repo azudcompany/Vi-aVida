@@ -396,3 +396,78 @@ html.no-gate .gate { display: none; }
   .hero__img img, .hero__ring, .hero__scroll::before { animation: none; }
   .js [data-reveal], .js .hero__in, .js .hero__img, .js .hero__ring, .js .hero__sub, .js .hero__foot { opacity: 1; transform: none; }
 }
+
+/* ==========================================================
+   Fondo con imágenes (html.bg-on). Sin la clase se ve la versión de fondo blanco.
+   ========================================================== */
+.bgfx { display: none; }
+html.bg-on .bgfx { display: block; position: fixed; inset: 0; z-index: -1; overflow: hidden; background: #120d0d; pointer-events: none; }
+.bgfx__layer { position: absolute; inset: 0; opacity: 0; transition: opacity 1.6s var(--ease); }
+.bgfx__layer.is-on { opacity: 1; }
+.bgfx__layer img { width: 100%; height: 100%; object-fit: cover; filter: saturate(.86) contrast(1.05) brightness(1.02); transform: scale(1.06); }
+.bgfx__layer.is-on img { animation: bgdrift 46s ease-in-out infinite alternate; }
+@keyframes bgdrift { from { transform: scale(1.06) translate3d(0, 0, 0); } to { transform: scale(1.16) translate3d(-1.2%, -1.5%, 0); } }
+/* Tinte: bordó + tierra, para bajar los colores y que el texto se lea */
+.bgfx__tint {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(90% 70% at 78% 12%, rgba(130, 36, 54, .36), transparent 62%),
+    radial-gradient(80% 60% at 8% 100%, rgba(78, 52, 28, .28), transparent 60%),
+    linear-gradient(180deg, rgba(24, 10, 15, .54), rgba(16, 9, 11, .66));
+}
+
+html.bg-on {
+  --ink-2: rgba(242, 238, 231, .84);
+  --muted: rgba(242, 238, 231, .62);
+  --line: rgba(242, 238, 231, .2);
+}
+html.bg-on body { background: #120d0d; color: var(--bone); }
+html.bg-on :focus-visible { outline-color: var(--bone); }
+
+/* Puerta de edad y menú */
+html.bg-on .gate { background: #120d0d; color: var(--bone); }
+html.bg-on .menu { background: #120d0d; color: var(--bone); }
+
+/* Botones */
+html.bg-on .btn--ink { background: var(--bone); color: var(--ink); }
+html.bg-on .btn--ink:hover { background: var(--wine); color: var(--bone); }
+html.bg-on .btn--line:hover { background: var(--bone); color: var(--ink); border-color: var(--bone); }
+
+/* Header */
+html.bg-on .hd { color: var(--bone); }
+html.bg-on .hd.is-solid, html.bg-on .hd.is-dark.is-solid { background: rgba(18, 12, 12, .62); border-bottom-color: rgba(242, 238, 231, .12); }
+
+/* Portada */
+html.bg-on .hero__ring text { fill: var(--bone); }
+html.bg-on .hero__title, html.bg-on .hero__word { text-shadow: 0 2px 40px rgba(10, 6, 6, .45); }
+html.bg-on .hero__img { box-shadow: 0 30px 90px rgba(0, 0, 0, .45); }
+
+/* Secciones: transparentes sobre el fondo */
+html.bg-on .year { background: transparent; }
+html.bg-on .exp { background: rgba(14, 9, 9, .5); }
+html.bg-on .year__bar span { background: var(--bone); }
+html.bg-on .wide__frame, html.bg-on .terroir__img, html.bg-on .year__img { background: rgba(242, 238, 231, .08); }
+html.bg-on .wide figcaption { color: var(--muted); }
+
+/* Vinos: paneles de vidrio */
+html.bg-on .wine__panel { background: rgba(242, 238, 231, .08); box-shadow: inset 0 0 0 1px rgba(242, 238, 231, .14); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); }
+html.bg-on .wine__panel:hover { background: rgba(242, 238, 231, .14); }
+html.bg-on .wine__panel img { filter: drop-shadow(0 22px 26px rgba(0, 0, 0, .5)); }
+html.bg-on .wine__tag { color: #e8b4b8; }
+
+/* Textos y detalles que usaban tinta oscura */
+html.bg-on .year__n { color: #e8b4b8; }
+html.bg-on .news__ok { color: #e8b4b8 !important; }
+html.bg-on .news { border-bottom-color: var(--bone); }
+html.bg-on .news input { color: var(--bone); }
+html.bg-on .news.is-error { border-color: #e8b4b8; }
+html.bg-on .visit__grid p a { color: var(--bone); }
+html.bg-on .visit__grid p a:hover { border-color: var(--bone); }
+html.bg-on .ft__row nav { color: var(--bone); }
+html.bg-on .ft__row nav a:hover { color: #e8b4b8; }
+html.bg-on ::selection { background: var(--bone); color: var(--ink); }
+
+@media (prefers-reduced-motion: reduce) {
+  .bgfx__layer { transition: none; }
+  .bgfx__layer.is-on img { animation: none; }
+}

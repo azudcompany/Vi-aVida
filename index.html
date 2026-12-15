@@ -12,12 +12,25 @@
 <link rel="preload" as="font" type="font/woff2" href="fonts/cormorant-garamond-latin-300-normal.woff2" crossorigin>
 <link rel="preload" as="image" href="img/circulo.webp">
 <link rel="stylesheet" href="css/site.css">
-<script>document.documentElement.classList.add('js');</script>
+<script>document.documentElement.classList.add('js');
+/* Fondo con imágenes: activado por defecto. Para ver la versión de fondo blanco: agregar ?fondo=blanco al link */
+if (!/[?&]fondo=blanco/.test(location.search)) document.documentElement.classList.add('bg-on');</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Winery","name":"Finca Viñavida","address":{"@type":"PostalAddress","streetAddress":"Ruta Nacional 94","addressLocality":"Los Chacayes","addressRegion":"Mendoza","addressCountry":"AR"},"email":"experiencia@vinavida.com.ar","telephone":"+54 9 2616 56-6666","sameAs":["https://www.instagram.com/fincavinavida/"]}
 </script>
 </head>
 <body>
+
+<!-- Fondo fijo: las imágenes del viñedo cambian al bajar (se activa con html.bg-on) -->
+<div class="bgfx" aria-hidden="true">
+  <div class="bgfx__layer is-on" data-bg="0"><img src="img/hero-poster.webp" alt="" decoding="async"></div>
+  <div class="bgfx__layer" data-bg="1"><img src="img/circulo.webp" alt="" decoding="async"></div>
+  <div class="bgfx__layer" data-bg="2"><img src="img/galeria-copas.webp" alt="" decoding="async"></div>
+  <div class="bgfx__layer" data-bg="3"><img src="img/galeria-cordillera.webp" alt="" decoding="async"></div>
+  <div class="bgfx__layer" data-bg="4"><img src="img/exp-cosecha.webp" alt="" decoding="async"></div>
+  <div class="bgfx__layer" data-bg="5"><img src="img/exp-picnic.webp" alt="" decoding="async"></div>
+  <div class="bgfx__tint"></div>
+</div>
 
 <!-- Edad -->
 <div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gate-q">

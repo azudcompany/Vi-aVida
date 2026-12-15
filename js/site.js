@@ -201,6 +201,25 @@
     return function () { gsap.set([disc, '.hero__word', '.hero__ring text', '.hero__meta', track], { clearProps: 'all' }); };
   });
 
+  /* ---------- Fondo con imágenes: cambia según la sección ---------- */
+  var bgLayers = $$('.bgfx__layer');
+  var bgNow = 0;
+  function setBg(i) {
+    if (i === bgNow || !bgLayers[i]) return;
+    bgNow = i;
+    bgLayers.forEach(function (l, k) { l.classList.toggle('is-on', k === i); });
+  }
+  if (bgLayers.length && html.classList.contains('bg-on')) {
+    [['#inicio', 0], ['#finca', 1], ['.wide', 1], ['#vinos', 2], ['#chacayes', 3], ['#anio', 4], ['#experiencia', 5], ['#visitanos', 0], ['.ft', 0]].forEach(function (m) {
+      var el = $(m[0]);
+      if (!el) return;
+      ScrollTrigger.create({
+        trigger: el, start: 'top 55%', end: 'bottom 55%',
+        onToggle: function (self) { if (self.isActive) setBg(m[1]); }
+      });
+    });
+  }
+
   if (reduce) { ScrollTrigger.refresh(); return; }
 
   /* ---------- Header: fondo y progreso en el logo ---------- */
